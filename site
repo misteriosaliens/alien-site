@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mistérios Alienígenas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            color: #00ffcc;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(90deg, #001f1f, #004040);
+            color: #00ffcc;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        nav {
+            background-color: #003333;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: #00ffcc;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #66ffff;
+        }
+
+        section {
+            padding: 2rem;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #66ffff;
+        }
+
+        .alien-img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        footer {
+            background-color: #001a1a;
+            color: #00cccc;
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .highlight {
+            color: #99ffcc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>👽 Mistérios Alienígenas 👽</h1>
+        <p>Explorando o desconhecido do universo</p>
+    </header>
+
+    <nav>
+        <a href="#origens">Origens</a>
+        <a href="#avistamentos">Avistamentos</a>
+        <a href="#teorias">Teorias</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="origens">
+        <h2>🌌 Origens dos Alienígenas</h2>
+        <p>
+            Desde tempos antigos, a humanidade olha para as estrelas e se pergunta: 
+            <span class="highlight">“Estamos sozinhos?”</span> 
+            Diversas civilizações, como os egípcios e os maias, deixaram registros misteriosos 
+            que muitos acreditam serem provas de visitas extraterrestres.
+        </p>
+        <img class="alien-img" src="https://upload.wikimedia.org/wikipedia/commons/9/99/Alien.svg" alt="Desenho de alienígena">
+    </section>
+
+    <section id="avistamentos">
+        <h2>🛸 Avistamentos Famosos</h2>
+        <ul>
+            <li><strong>Roswell (1947):</strong> Um dos casos mais famosos de OVNIs na história.</li>
+            <li><strong>Área 51:</strong> Base militar secreta que desperta curiosidade mundial.</li>
+            <li><strong>Fênix (1997):</strong> Milhares testemunharam luzes misteriosas sobre o céu do Arizona.</li>
+        </ul>
+    </section>
+
+    <section id="teorias">
+        <h2>🔭 Teorias e Possibilidades</h2>
+        <p>
+            Cientistas acreditam que, em um universo com bilhões de galáxias, é quase impossível 
+            que sejamos os únicos seres inteligentes. 
+            Teorias variam desde civilizações avançadas observando a Terra até hipóteses de dimensões paralelas.
+        </p>
+    </section>
+
+    <section id="contato">
+        <h2>📡 Contato</h2>
+        <p>Quer compartilhar um avistamento ou teoria? Envie uma mensagem para:</p>
+        <p><strong>contato@mistériosalienigenas.com</strong></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Mistérios Alienígenas — Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
